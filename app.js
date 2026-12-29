@@ -1,5 +1,5 @@
 // Untuk menghubungkan Google Sheets, isi URL Web App Apps Script pada API_URL.
-const API_URL = "";
+const API_URL = "https://script.google.com/macros/s/AKfycbym4qjYIo2iv-BaenoVgaKmolXBqx2HxZsDPgUb3jZ9rHCqNCR6KmJPW_rqaipiITnI/exec";
 
 const surveyQuestions = {
   pelanggan: [
