@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Admin Kuesioner Pertashop</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="hero"><div class="container"><p class="eyebrow">PENGELOLAAN DATA</p><h1>Admin Kuesioner Pertashop</h1><p>Halaman untuk melihat jawaban responden.</p></div></header>
+<main class="container"><section class="panel">
+<a href="index.html">← Kembali ke kuesioner</a>
+<h2>Data jawaban</h2>
+<p class="muted">Data lokal hanya tersedia pada browser/perangkat yang digunakan untuk mengisi. Data online tersedia setelah Google Sheets dihubungkan.</p>
+<div class="admin-tools"><button class="secondary" id="refresh">Muat ulang data</button><button class="secondary" id="export">Unduh CSV</button><button class="secondary" id="clear">Hapus data lokal</button></div>
+<div id="admin-status" class="form-message"></div><div id="responses"></div>
+</section></main><script src="admin.js"></script>
+</body></html>
